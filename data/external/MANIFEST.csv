@@ -1,0 +1,8 @@
+name,path,origin,version,commit,bytes,sha256
+ntps_units,data/external/ntps_units.csv,hssling/india-tb-priority-tool data/extracted/ntps_units.csv,v1.0.1,554c582,12213,8a7b948769847d11ee386c62ca98b03b707e915852dff2f5ab994b2f3e64efbd
+notif_2021,data/external/notif_2021.csv,hssling/tb-child-detection data/extracted/notif_2021.csv,v1.0.0,33457da,5044,40ac87c7e6bce7b97c965d66ff97d00dc5b9d148e1f004f8367cf84cf15ab629
+notif_2022,data/external/notif_2022.csv,hssling/tb-child-detection data/extracted/notif_2022.csv,v1.0.0,33457da,4710,3187fe98d4ee1767086cd450d4e041b4ff9df0d4b858b24cbd2b223db1543608
+notif_2023,data/external/notif_2023.csv,hssling/tb-child-detection data/extracted/notif_2023.csv,v1.0.0,33457da,4704,3bf291401c2cf5ebadd3056dbba7156cc412e0e9e5f5b9522247756a58e3828f
+paed_2021,data/external/paed_2021.csv,hssling/tb-child-detection data/extracted/paed_2021.csv,v1.0.0,33457da,4786,62149e343c54dc5ddc36f354144c2ee89aa2babbe286433d19061c49f3ebacce
+paed_2022,data/external/paed_2022.csv,hssling/tb-child-detection data/extracted/paed_2022.csv,v1.0.0,33457da,4428,c27742311e30888a19377114c552e3b0397d7733b712f0c13f7ef9cb4e6cc070
+paed_2023,data/external/paed_2023.csv,hssling/tb-child-detection data/extracted/paed_2023.csv,v1.0.0,33457da,4367,3fd25b6a0d2f8ad812728c67cd17b536a0ef7f7d86973580a63013190bf2b505

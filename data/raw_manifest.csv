@@ -1,0 +1,5 @@
+name,path,origin,bytes,sha256
+itr2022,data_raw/itr/TBAnnaulReport2022.pdf,"India TB Report 2022, Central TB Division, MoHFW (tbcindia.mohfw.gov.in)",50821996,dc9ff4a88a28eb87232770d0956fe92b2b266b15e5794f879a7335b7c083418b
+itr2023,data_raw/itr/ITR2023.pdf,"India TB Report 2023, Central TB Division, MoHFW (tbcindia.mohfw.gov.in)",54233272,0817ac3a1e7a03273438073d4e685f88aa93507ad115ec5c6588edfddc8f0b7b
+itr2024,data_raw/itr/ITR2024.pdf,"India TB Report 2024, Central TB Division, MoHFW (tbcindia.mohfw.gov.in)",13740439,e37f9f406153b5e9a19726538c3f4d09dc4c470281c34fe511adaa56a0e22765
+ntps_report,data_raw/ntps/NTPS_2019_21_report.pdf,"National TB Prevalence Survey in India 2019-2021, ICMR-NIRT",15316407,884ffdd205d3b69569b06b3058ea77c490d44b1f2af6c3622f99282d60f04f83

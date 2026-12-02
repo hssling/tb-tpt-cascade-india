@@ -1,0 +1,19 @@
+{
+  "exposure": {
+    "definition": "change in under-5 TPT coverage (initiated/eligible), 2021 to 2022",
+    "sd": 0.15441971874787394,
+    "mean": 0.04256778568531321,
+    "n": 35
+  },
+  "outcome": {
+    "definition": "change in child (0-14) share of notifications, 2022 to 2023",
+    "sd": 0.0044560331200806606,
+    "mean": -0.0008643871814190456,
+    "n": 34
+  },
+  "n_units_both": 34,
+  "alpha": 0.05,
+  "power": 0.8,
+  "mde_slope": 0.014291390994882166,
+  "unit_of_slope": "change in child share per 1.0 change in under-5 coverage (proportions)"
+}

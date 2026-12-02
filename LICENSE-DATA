@@ -1,0 +1,12 @@
+Derived data licence
+
+The derived data in this repository (data/extracted/*.csv and outputs/*) are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/
+
+The cascade values are transcribed from the annexures of the India TB Reports (Central TB Division, Ministry of
+Health and Family Welfare, Government of India), editions 2022, 2023 and 2024 (data years 2021-2023). Each extracted
+row records its source file and PDF page. Notification inputs in data/external/ come from earlier releases listed in
+data/external/MANIFEST.csv. Survey prevalence values are from the National TB Prevalence Survey in India 2019-2021
+(Indian Council of Medical Research). Global Burden of Disease (GBD) 2023 results are not redistributed; download
+them from the IHME GBD Results Tool (query in data/gbd_manifest.csv) and cite IHME under its own terms.

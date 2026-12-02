@@ -1,0 +1,6 @@
+data/external/* -text
+outputs/** -text
+ANALYSIS_PLAN*.md -text
+data/extracted/* -text
+ANALYSIS_PLAN.sha256 -text
+ANALYSIS_PLAN*.sha256 -text

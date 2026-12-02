@@ -1,0 +1,16 @@
+{
+  "title": "tbtpt: household-contact TB preventive treatment across India's States, 2021-2023. Code, extracted data and analysis plan",
+  "upload_type": "software",
+  "description": "Code, data extracted from the State annexures of the India TB Reports (data years 2021-2023), and an analysis plan fingerprinted before analysis, for a study of household-contact tuberculosis preventive treatment (TPT) across Indian States and Union Territories. The code reads the published tables and checks them against the printed national totals, applies pre-specified data-quality rules, decomposes TPT starts per notified index patient into four steps (index patient visited, contacts listed, contacts eligible, TPT started), fits hierarchical Bayesian models (numpyro, NUTS) with posterior probabilities of the binding step, estimates TB cases and deaths averted by closing the initiation gap (Monte Carlo over verified literature inputs and GBD 2023 case fatality), compares contact-screening yield with expectations from contact-prevalence evidence and the National TB Prevalence Survey, computes a concentration index of TPT against TB incidence, and runs a pre-registered first-difference test of under-5 TPT coverage against the child share of notifications with a negative control and a minimum detectable effect. Source PDFs and GBD downloads are not redistributed; their SHA-256 values are listed. Code: MIT licence. Derived data: CC BY-NC 4.0 (see LICENSE-DATA).",
+  "creators": [
+    {"name": "Siddalingaiah, H S", "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India", "orcid": "0000-0002-4771-8285"}
+  ],
+  "license": "MIT",
+  "keywords": ["tuberculosis", "India", "tuberculosis preventive treatment", "household contacts", "care cascade", "Bayesian hierarchical model"],
+  "version": "1.0.0",
+  "access_right": "open",
+  "publication_date": "2026-12-02",
+  "related_identifiers": [
+    {"relation": "isIdenticalTo", "identifier": "https://github.com/hssling/tb-tpt-cascade-india/tree/v1.0.0", "scheme": "url", "resource_type": "software"}
+  ]
+}

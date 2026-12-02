@@ -1,0 +1,6 @@
+.superpowers/
+__pycache__/
+manuscript/
+data_raw/
+.pytest_cache/
+outputs_fast/

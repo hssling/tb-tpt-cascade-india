@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tbtpt"
+version = "0.1.0"
+description = "Household-contact TB preventive treatment cascade across India's States, 2021-2023"
+requires-python = ">=3.14"
+license = "MIT"
+dependencies = [
+    "numpy==2.3.5",
+    "scipy==1.16.3",
+    "pandas==2.3.3",
+    "statsmodels==0.14.5",
+    "numpyro==0.19.0",
+    "jax==0.8.1",
+    "jaxlib==0.8.1",
+    "matplotlib==3.10.7",
+    "PyMuPDF==1.27.2.3",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
