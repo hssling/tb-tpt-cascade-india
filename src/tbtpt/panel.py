@@ -1,4 +1,4 @@
-"""D3 pre-registered ecological test (ANALYSIS_PLAN section 8).
+"""D3 pre-specified ecological test (ANALYSIS_PLAN section 8).
 
 Primary: across States, dy = a + b dx + e (OLS, unweighted), dx = change in under-5 TPT coverage 2021 -> 2022,
 dy = change in the child (0-14) share of notifications 2022 -> 2023; 95% interval for b from a wild bootstrap

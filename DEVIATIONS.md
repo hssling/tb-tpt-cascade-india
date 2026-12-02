@@ -8,11 +8,11 @@ before and after.
 
 ### 1. State-year deviation in the cascade models
 
-Reason: the registered model failed its own posterior predictive check (section 3), because States moved in
+Reason: the original model (plan v1.0) failed its own posterior predictive check (section 3), because States moved in
 different directions between 2022 and 2023 and one common year effect cannot represent that. Written and
 fingerprinted after a code-check run and before any averted-burden, yield, equity or D3 estimate was produced.
 
-| Production run (4 × 1000 × 1000) | Registered model | Amended model (primary) |
+| Production run (4 × 1000 × 1000) | Original model (plan v1.0) | Amended model (primary) |
 | --- | --- | --- |
 | Share of observed counts inside 95% predictive intervals, by step | m1 0.43, m2 0.59, m3 0.34, m4 0.21, screen 0.31, yield 0.66, m4 <5 0.27, m4 ≥5 0.14 | 1.00 for every step |
 | Convergence (max R-hat, min ESS) | 1.0007, 2151 | 1.0020, 1419 |
@@ -21,7 +21,7 @@ fingerprinted after a code-check run and before any averted-burden, yield, equit
 | States whose most probable binding step is initiation (m4), 2023 | 34 of 35 | 34 of 35 |
 
 The headline results do not depend on the amendment. Under the amended model, a predictive check that every State-year passes is expected and is not by
-itself evidence of fit; its purpose here is to show that the registered form could not reproduce the data.
+itself evidence of fit; its purpose here is to show that the original form could not reproduce the data.
 
 Implementation note: the State effect is integrated out (each State's vector of cell values is multivariate normal
 with covariance σ²J + τ²I). This is the same model; the centred and non-centred forms of the State effect mixed too
@@ -34,6 +34,11 @@ Jammu and Kashmir (with Ladakh), all years: no rate printed → GBD population o
 units only. Sources are listed in `outputs/results.json` (`population_sources`).
 
 ## Clarifications (no change to any rule)
+
+- Wording (v1.0.1): "pre-registered" in ANALYSIS_PLAN.md and "registered model" in ANALYSIS_PLAN_AMENDMENT_1.md
+  mean fixed by SHA-256 fingerprint before analysis; the plan was not lodged with an external registry. Both
+  files are fingerprinted and are left unchanged; elsewhere the terms are "pre-specified" and "original model".
+  The key `registered_model` in `outputs/results.json` holds the original-model results.
 
 - S1 (flagged State-years dropped): the models behind the averted-burden and yield results (initiation by age,
   yield) are refitted; the observed binding step and D3 are recomputed. The visit, listing and eligibility models

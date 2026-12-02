@@ -1,4 +1,4 @@
-"""Run the pre-registered analysis (ANALYSIS_PLAN.md v1.0). Refuses to run if the plan's fingerprint changed.
+"""Run the pre-specified analysis (ANALYSIS_PLAN.md v1.0). Refuses to run if the plan's fingerprint changed.
 
 Run:  python -I src/run_all.py [--fast] [--out DIR]
 Sections, in plan order: gate -> extraction checks -> quality -> steps/decomposition -> model (diagnostics, PPC;
@@ -86,7 +86,7 @@ def poisson_data(rows):
 
 
 def fit_all(rows, cfg, steps=None, cell_effect=True):
-    """Cascade models; cell_effect=True is Amendment 1 (primary), False the registered form."""
+    """Cascade models; cell_effect=True is Amendment 1 (primary), False the original form (plan v1.0)."""
     from tbtpt import model
     kw = dict(seed=SEED, chains=cfg["chains"], warmup=cfg["warmup"], draws=cfg["draws"], cell_effect=cell_effect)
     fits, diag = {}, {}
@@ -316,8 +316,8 @@ def analyse(cfg, out: Path):
     res["s1"] = {"diagnostics": d1, "averted_cases_2023": av1[averted.TOTAL]["cases"],
                  "yield_o_e2_2023": averted._summ(obs1 / exp1), "binding_counts_2023": b1,
                  "d3": d3(s1_rows, notif, paed, cfg, expected, out, write=False)}
-    # registered model (before Amendment 1), reported alongside
-    print("registered model", flush=True)
+    # original model (plan v1.0, before Amendment 1), reported alongside
+    print("original model (plan v1.0)", flush=True)
     fr, dr = fit_all(rows, cfg, cell_effect=False)
     m4r = {"u5": fr["m4_u5"]["p"], "5p": fr["m4_5p"]["p"]}
     layr = yieldcal.layers(rows, 2023, fr["yield"]["p"], n=cfg["mc"], seed=SEED, inc_rate=rate, keep_draws=True)
@@ -380,7 +380,7 @@ def d3(rows, notif, paed, cfg, expected, out, write):
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Run the pre-registered TPT cascade analysis.")
+    ap = argparse.ArgumentParser(description="Run the pre-specified TPT cascade analysis.")
     ap.add_argument("--fast", action="store_true")
     ap.add_argument("--out", type=Path)
     a = ap.parse_args(argv)

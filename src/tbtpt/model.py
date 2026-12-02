@@ -6,7 +6,7 @@ beta ~ N(0, 1). The centred form is used because the counts are large and the da
 Count step (contacts per visited index patient): y ~ Poisson(offset * lambda), log lambda with the same structure.
 Amendment 1 (cell_effect=True): a State-year deviation e_{s,t} ~ N(0, tau), tau ~ HalfNormal(1), is added to the
 linear predictor, because State trajectories between years differ more than a common year effect allows (the
-registered form fails its posterior predictive check). Cells without data take e from N(0, tau). It is written in the
+original form (plan v1.0) fails its posterior predictive check). Cells without data take e from N(0, tau). It is written in the
 form with theta integrated out (same model): each State's vector of cell values mu_s ~ MVN(alpha + beta,
 sigma^2 J + tau^2 I), where J is all ones. The counts pin each mu and no State-level parameter is left to mix.
 Cells with a missing count are left out of the likelihood; every unit-year still gets a posterior through pooling.

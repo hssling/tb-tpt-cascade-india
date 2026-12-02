@@ -6,10 +6,10 @@ abstract: >-
   2021-2023) and an analysis plan fingerprinted before analysis, for a study of the
   household-contact tuberculosis preventive treatment cascade across Indian States:
   where contacts are lost, the burden that closing the gaps would avert, screening
-  yield against expectation, equity, and a pre-registered ecological test.
+  yield against expectation, equity, and a pre-specified ecological test.
 type: software
-version: "1.0.0"
-doi: "10.5281/zenodo.24743603"
+version: "1.0.1"
+doi: "10.5281/zenodo.24744375"
 date-released: "2026-12-02"
 authors:
   - family-names: "Siddalingaiah"
@@ -21,8 +21,8 @@ authors:
 license: MIT
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24743603"
-    description: "Archived release v1.0.0"
+    value: "10.5281/zenodo.24744375"
+    description: "Archived release v1.0.1"
 repository-code: "https://github.com/hssling/tb-tpt-cascade-india"
 keywords:
   - tuberculosis

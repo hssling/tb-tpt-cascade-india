@@ -8,7 +8,7 @@ cascade in Indian States and Union Territories, data years 2021-2023. It asks:
   expect?
 - **Q3.** Is TPT concentrated in the States with most TB?
 - **D1-D3.** What effect of TPT on burden can be expected (D1 evidence, D2 expected size), and is one visible across
-  States (D3, a pre-registered ecological test with a negative control and a minimum detectable effect)?
+  States (D3, a pre-specified ecological test with a negative control and a minimum detectable effect)?
 
 ## Contents
 
@@ -48,7 +48,7 @@ Seed 20261202 throughout. Python 3.14.
 
 ## Citation
 
-Siddalingaiah HS. tbtpt: household-contact TB preventive treatment across India's States, 2021-2023. Code, extracted data and analysis plan. Version 1.0.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.24743603
+Siddalingaiah HS. tbtpt: household-contact TB preventive treatment across India's States, 2021-2023. Code, extracted data and analysis plan. Version 1.0.1. Zenodo, 2026. https://doi.org/10.5281/zenodo.24744375 (all versions: https://doi.org/10.5281/zenodo.24743602)
 
 ## Licences
 

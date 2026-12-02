@@ -148,7 +148,7 @@ def fig5(out: Path):
     ax.set_xlabel("Change in under-5 TPT coverage, 2021 to 2022")
     ax.set_ylabel("Change in child share of notifications, 2022 to 2023")
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.16), fontsize=5.5, ncol=2)
-    ax.set_title("Pre-registered ecological test (D3)", loc="left", color=INK, fontsize=8)
+    ax.set_title("Pre-specified ecological test (D3)", loc="left", color=INK, fontsize=8)
     _save(fig, out, "fig5_d3.png")
 
 
